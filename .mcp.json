@@ -1,8 +1,8 @@
 {
   "mcpServers": {
     "hostinger": {
-      "command": "npx",
-      "args": ["hostinger-api-mcp@latest"]
+      "type": "http",
+      "url": "https://mcp.hostinger.com"
     }
   }
 }
